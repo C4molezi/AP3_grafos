@@ -1,0 +1,25 @@
+# Cidades da região de Cachoeira do Sul -- tempos de viagem FICTÍCIOS, em minutos
+# Grafo dirigido: cada linha é uma aresta ORIGEM DESTINO PESO
+CS RP 45
+RP CS 45
+CS RS 50
+RS CS 50
+CS CA 55
+CA CS 55
+CS CP 110
+CP CS 70
+CS SS 80
+SS CS 80
+RS SM 40
+SM RS 40
+SS SM 55
+SM SS 55
+SS CP 45
+CP SS 45
+RP SC 40
+SC RP 40
+CA SC 50
+SC CA 50
+CA SM 100
+SM CA 100
+SM CS 75

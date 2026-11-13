@@ -1,0 +1,5 @@
+# Grafo dirigido com um ciclo de peso negativo: A -> B -> C -> A (peso -2)
+A B 1
+B C -2
+C A -1
+C D 2
